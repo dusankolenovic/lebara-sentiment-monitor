@@ -17,6 +17,42 @@
   },
   "reviews": [
     {
+      "id": "6b10a208f96eab55e1f856d6",
+      "title": "Very helpful experience with Ali ",
+      "body": "Ali was very helpful when I was having difficulty activating my eSIM in Morocco. I received quick responses with step by step instructions on what to do. ",
+      "rating": 5,
+      "author": "Lham",
+      "date": "2026-12-03T00:56:08.000Z",
+      "url": "https://www.trustpilot.com/reviews/6b10a208f96eab55e1f856d6"
+    },
+    {
+      "id": "6b108dd26a7533cc161594e8",
+      "title": "I just purchased a travel eSIM and it…",
+      "body": "I just purchased a travel eSIM and it just took me very short time. The price is very competitive. I had some questions after installing and contact the support team. The response is quick and Ali solve my query right away. Thanks.",
+      "rating": 5,
+      "author": "YS",
+      "date": "2026-12-02T23:29:54.000Z",
+      "url": "https://www.trustpilot.com/reviews/6b108dd26a7533cc161594e8"
+    },
+    {
+      "id": "6b102e4183c0ff8f13631a1a",
+      "title": "Great work",
+      "body": "Great work! He got me connected when I was in Cape Town, after travelling from London. I would recommend!!",
+      "rating": 5,
+      "author": "EM7",
+      "date": "2026-12-02T16:42:09.000Z",
+      "url": "https://www.trustpilot.com/reviews/6b102e4183c0ff8f13631a1a"
+    },
+    {
+      "id": "6b102bdcd8405b7ad9340b05",
+      "title": "Spoke to Karuna and she explained…",
+      "body": "Spoke to Karuna and she explained everything I needed to know about travel sim ",
+      "rating": 5,
+      "author": "Yusuf Patel",
+      "date": "2026-12-02T16:31:56.000Z",
+      "url": "https://www.trustpilot.com/reviews/6b102bdcd8405b7ad9340b05"
+    },
+    {
       "id": "6b0f4e9c2b36d3ccda7661f3",
       "title": "Very helpful with clear explanations…",
       "body": "Very helpful with clear explanations Sumedh Jagto",
@@ -519,43 +555,7 @@
       "author": "Claire McLean",
       "date": "2026-11-23T13:31:46.000Z",
       "url": "https://www.trustpilot.com/reviews/6b042422439677d752059376"
-    },
-    {
-      "id": "6b0407df2c75f03980d99783",
-      "title": "Aman in support helped perfectly",
-      "body": "Aman in support helped perfectly! Got me sorted with help for my phone when the app was a bit dodgy",
-      "rating": 5,
-      "author": "Michael",
-      "date": "2026-11-23T11:31:11.000Z",
-      "url": "https://www.trustpilot.com/reviews/6b0407df2c75f03980d99783"
-    },
-    {
-      "id": "6b03edddabdf6aedd979780d",
-      "title": "Thank you to Siddharth for helping me…",
-      "body": "Thank you to Siddharth for helping me with my enquiry today they provided exceptional customer service today a big thank you for providing this solution ",
-      "rating": 5,
-      "author": "Rebecca Catley",
-      "date": "2026-11-23T09:40:13.000Z",
-      "url": "https://www.trustpilot.com/reviews/6b03edddabdf6aedd979780d"
-    },
-    {
-      "id": "6b02d66649f00a50a95cc6d4",
-      "title": "Deepali was very helpful and patient is…",
-      "body": "Deepali was very helpful and patient is helping me with my eSIM. I am grateful to them.",
-      "rating": 5,
-      "author": "Consumer",
-      "date": "2026-11-22T13:47:50.000Z",
-      "url": "https://www.trustpilot.com/reviews/6b02d66649f00a50a95cc6d4"
-    },
-    {
-      "id": "6b02c907af9e921a629c143b",
-      "title": "Absolutely horrendous experience with…",
-      "body": "Absolutely horrendous experience with Ankush but thankfully spoke with another customer service agent called Ali who managed to help & save the day.  ",
-      "rating": 5,
-      "author": "Consumer",
-      "date": "2026-11-22T12:50:47.000Z",
-      "url": "https://www.trustpilot.com/reviews/6b02c907af9e921a629c143b"
     }
   ],
-  "fetchedAt": "2026-12-02T01:34:11.802Z"
+  "fetchedAt": "2026-12-03T06:32:23.181Z"
 }
